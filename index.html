@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#10131a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <title>Tilt Maze</title>
+</head>
+<body>
+  <header>
+    <div>Level <b id="level">1</b></div>
+    <div id="time">0.0s</div>
+    <div>Best <b id="best">–</b></div>
+  </header>
+
+  <main><canvas id="game"></canvas></main>
+
+  <div id="overlay">
+    <div class="card">
+      <h1 id="title">Tilt Maze</h1>
+      <p id="msg">Tilt your device to roll the ball to the green goal. Shake for a new maze.</p>
+      <button id="start">Start</button>
+      <p class="small" id="hint"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
